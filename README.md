@@ -100,6 +100,11 @@ AA.exe -Mode Display|Input|Both  -IntervalSeconds <n>  -Active|-Inactive
 
 Przykład skrótu: `AA.exe -Mode Display -Inactive`.
 
+## Prywatność
+
+AA nie zbiera żadnych danych ani telemetrii. Jedyne połączenia sieciowe to sprawdzanie
+i pobieranie aktualizacji z GitHuba (można je wyłączyć). Szczegóły: [PRIVACY.md](PRIVACY.md).
+
 ## Licencja
 
 MIT — patrz plik `LICENSE`.
